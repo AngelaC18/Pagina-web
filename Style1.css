@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.header {
+    width: 100%;
+    height: 120px;
+    background-color: #001111;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+    background-color: #e5bddf;
+    border-radius: 50%;
+}
+
+.right-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;        
+    padding: 40px;
+    background-color: #ffffff;}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    gap: 40px;
+}
+
+.image {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;}
+
+.right-side {
+    width: 350px;
+}
+
+.right-side h1 {
+    color: #001111;
+    margin-bottom: 20px;
+    font-size: 60px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 380px;
+}
+
+
+.subtitle {
+    color: #001111;
+    margin-bottom: 25px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    color: #001111;
+    font-size: 13px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input {
+    padding: 10px;
+    border: 2px solid #e5bddf;
+    border-radius: 3px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px;
+    background-color: #001111;
+    border: none;
+    color: #e5bddf;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #e5bddf;
+     color: #011;
+}
+
+.message {
+    margin-top: 15px;
+    color: #e5bddf;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column-reverse; 
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .right-side {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .right-side h1 {
+        font-size: 36px; 
+        text-align: center;
+    }
+
+    .subtitle {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .image {
+        width: 100%;
+        height: 150px; 
+        background-size: cover;
+        background-position: center;
+    }
+
+    .header {
+        height: 80px;
+        padding-left: 20px;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+}
